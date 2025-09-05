@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap');
+
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+}
+
+.offcanvas-body .nav-link {
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.offcanvas-body .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #fc0;
+  transition: width 0.3s ease-in-out;
+}
+
+.offcanvas-body .nav-link:hover::after {
+  width: 100%;
+  background-color: #000;
+}
+
+.offcanvas-body ul li a {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color: #353535;
+}
+
+.btn-primary {
+  border-radius: 20px;
+  width: 209px;
+  height: 69px;
+  background: #fc0;
+  border-color: #fc0;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #fc0;
+  border-color: #fc0;
+}
+
+.btn-outline-secondary {
+  border: 1px solid #000;
+  border-radius: 20px;
+  width: 209px;
+  height: 69px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 180%;
+  color: #353535;
+}
+
+.btn-outline-secondary:hover {
+  border-color: #000;
+  color: #353535;
+}
+
+.social-input p {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: #353535;
+}
+
+.social-input a img {
+  border: 10px solid #f4f3f3;
+  border-radius: 100%;
+
+}
+
+.social-input-mobile p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  color: #353535;
+}
+
+.social-input-mobile a img {
+  border: 8px solid #f4f3f3;
+  border-radius: 100%;
+}
+
+#experience-card .card-img {
+  width: 78px;
+  height: 79px;
+  margin: 39px 120px 18px;
+  padding: 0;
+}
+
+#experience-card .row h5 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  text-align: center;
+  color: #353535;
+  margin-top: 0;
+}
+
+#experience-card .row p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  text-align: center;
+  color: #7a7a7a;
+  margin: 0 47px 57px;
+}
+
+#experience-card .edit-cards {
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+  background: #fff;
+  margin: 151px 15px 165px;
+
+}
+
+#branding {
+  position: relative;
+}
+
+#branding h2 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 44px;
+  color: #353535;
+  margin: 0 0 21px 51px;
+}
+
+#branding p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 190%;
+  color: #353535;
+  margin: 0 65px 35px 51px;
+}
+
+#branding .btn-outline-secondary {
+  margin-left: 51px;
+  text
+}
+
+#branding .ellipse {
+  position: absolute;
+  top: -33px;
+  right: 229px;
+
+
+}
+
+#projects {
+  margin-top: 140px;
+}
+#branding .can-do{
+  text-align: left;
+}
+#projects .text-lg-end h2 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  text-align: right;
+  color: #353535;
+}
+
+#projects .text-lg-end p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  text-align: right;
+  color: #353535;
+}
+
+#projects .pcs{
+  margin-left: 60px;
+}
+
+#projects .pcs h3 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #353535;
+  font-family: var(--second-family);
+}
+
+#projects .pcs p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 180%;
+  color: #353535;
+}
+
+#projects .project-card{
+  border-radius: 20px;
+width: 380px;
+height: 93px;
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+}
+.project-card-text h6{
+font-weight: 600;
+font-size: 18px;
+line-height: 180%;
+color: #353535;
+}
+.project-card-text p{
+  font-weight: 500;
+font-size: 12px;
+line-height: 180%;
+color: #353535;
+}
+
+
+@media (max-width:991px) {
+  .navbar {
+    padding: 10px 0;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+      rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  }
+
+  .btn-primary {
+    border-radius: 10px;
+    width: 100px;
+    height: 35px;
+    background: #fc0;
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 180%;
+    color: #fff;
+  }
+
+  .btn-primary:hover {
+    background: #fc0;
+    border-color: #fc0;
+  }
+
+  .btn-outline-secondary {
+    border: 0.70px solid #353535;
+    border-radius: 10px;
+    width: 100px;
+    height: 35px;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 180%;
+    color: #353535;
+    padding: 0 !important;
+  }
+
+  .btn-outline-secondary:hover {
+    border-color: #000;
+    color: #353535;
+  }
+
+  #experience-card {
+    margin: 75px 0 85px;
+  }
+
+  #experience-card .card-img-mobile {
+    width: 43px;
+    height: 45px;
+    padding: 0;
+    margin: 26px 0 0 24px;
+  }
+
+  #experience-card .edit-cards {
+    border-radius: 12px;
+    width: 343px;
+    height: 156px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+    margin: 0 0 15px;
+  }
+
+  #experience-card .row h5 {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 180%;
+    color: #353535;
+    margin: 26px 130px 3px 15px;
+
+  }
+
+  #experience-card .row p {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 174%;
+    color: #7a7a7a;
+    margin: 0 30px 0 20px;
+    text-align: left;
+  }
+
+  #branding h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 24px;
+    color: #353535;
+    margin: 27px 0 17px 40px;
+  }
+
+  #branding p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 180%;
+    color: #353535;
+    margin: 0 31px 20px 40px;
+  }
+
+  #branding .btn-outline-secondary {
+    margin-left: 40px;
+  }
+
+  #branding .ellipse {
+    width: 38px;
+    height: 42px;
+    top: -17px;
+    right: 48px;
+  }
+
+  #projects .text-lg-end h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 24px;
+    color: #353535;
+  }
+
+  #projects .text-lg-end p {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 180%;
+    color: #7a7a7a;
+  }
+#projects .pcs{
+  margin-right: 50px;
+}
+  #projects .pcs h3 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 24px;
+    text-align: left;
+    color: #353535;
+  }
+
+  #projects .pcs p {
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 180%;
+    color: #353535;
+  }
+}
